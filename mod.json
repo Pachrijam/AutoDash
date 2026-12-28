@@ -7,7 +7,7 @@
 		"ios": "2.2091"
 	},
 	"id": "pachrijam.gdrl",
-	"name": "gdrl",
+	"name": "AutoDash",
 	"version": "v1.0.0",
 	"developer": "Pachrijam",
 	"description": "Reinforcement learning for Geometry Dash",

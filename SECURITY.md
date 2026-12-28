@@ -9,7 +9,7 @@ Report suspected vulnerabilities privately to paul830a@gmail.com. Include:
 
 - A description of the issue and potential impact
 - Steps to reproduce or a proof of concept
-- The affected gdrl, Geometry Dash, Geode, and operating system versions
+- The affected AutoDash, Geometry Dash, Geode, and operating system versions
 - Relevant logs or screenshots
 
 Please allow reasonable time for investigation and a fix before public

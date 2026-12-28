@@ -1,8 +1,8 @@
-# gdrl
+# AutoDash
 
-<img src="logo.png" width="150" alt="gdrl logo" />
+<img src="logo.png" width="150" alt="AutoDash logo" />
 
-gdrl is a reinforcement-learning project for Geometry Dash, built as a Geode mod.
+AutoDash is a reinforcement-learning project for Geometry Dash, built as a Geode mod.
 
 ## Status
 
@@ -48,7 +48,7 @@ The project repository is [Pachrijam/lambdaRL](https://github.com/Pachrijam/lamb
 
 ## License
 
-gdrl is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+AutoDash is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
 
 ## Resources
 

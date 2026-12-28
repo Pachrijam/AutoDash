@@ -1,6 +1,6 @@
-# Contributing to gdrl
+# Contributing to AutoDash
 
-Thank you for helping improve gdrl.
+Thank you for helping improve AutoDash.
 
 ## Ways to contribute
 
@@ -46,6 +46,6 @@ Pull requests are licensed under the repository's GPL-3.0 license.
 
 ## Reporting issues
 
-Include your operating system, Geometry Dash version, Geode version, gdrl
+Include your operating system, Geometry Dash version, Geode version, AutoDash
 version, exact reproduction steps, expected behavior, actual behavior, and
 relevant logs.

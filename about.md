@@ -1,4 +1,4 @@
-# gdrl
+# AutoDash
 
 A reinforcement-learning project for Geometry Dash.
 
