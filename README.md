@@ -1,0 +1,58 @@
+# gdrl
+
+<img src="logo.png" width="150" alt="gdrl logo" />
+
+gdrl is a reinforcement-learning project for Geometry Dash, built as a Geode mod.
+
+## Status
+
+This project is under active development. APIs and behavior may change.
+
+## Requirements
+
+- Geode SDK 6.2.0 or newer
+- Geometry Dash 2.2091
+- CMake 3.21 or newer
+- A C++23-compatible compiler
+- Geode CLI
+
+## Development setup
+
+1. Install the [Geode SDK](https://docs.geode-sdk.org/getting-started/).
+2. Set the `GEODE_SDK` environment variable to the SDK directory.
+3. Build the project:
+
+```sh
+geode build
+```
+
+For a manual CMake build:
+
+```sh
+cmake -S . -B build
+cmake --build build
+```
+
+## Running
+
+Build the mod, then install or load the generated `.geode` package through Geode.
+Run the mod in Practice Mode first while it is still experimental.
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md),
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) before
+opening an issue or pull request.
+
+The project repository is [Pachrijam/lambdaRL](https://github.com/Pachrijam/lambdaRL).
+
+## License
+
+gdrl is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+## Resources
+
+- [Geode SDK Documentation](https://docs.geode-sdk.org/)
+- [Geode SDK Source Code](https://github.com/geode-sdk/geode/)
+- [Geode CLI](https://github.com/geode-sdk/cli)
+- [Bindings](https://github.com/geode-sdk/bindings/)

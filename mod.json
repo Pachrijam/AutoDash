@@ -1,0 +1,19 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "pachrijam.gdrl",
+	"name": "gdrl",
+	"version": "v1.0.0",
+	"developer": "Pachrijam",
+	"description": "Reinforcement learning for Geometry Dash",
+	"license": "GPL-3.0",
+	"repository": "https://github.com/Pachrijam/lambdaRL",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
