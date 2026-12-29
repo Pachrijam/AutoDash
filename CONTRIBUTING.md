@@ -17,10 +17,49 @@ on the scope. Search existing issues and pull requests to avoid duplicate work.
 
 ## Development setup
 
-1. Install Geode and set `GEODE_SDK`.
-2. Use CMake 3.21 or newer and a C++23 compiler.
-3. Build with `geode build`.
-4. Test the mod in a development copy of Geometry Dash.
+### Pinned Windows toolchain
+
+- Windows 10/11 x64.
+- Visual Studio 2022 17.14 or newer (the IDE is optional; Build Tools is
+  sufficient), with the MSVC v143 toolset 14.44 / compiler 19.44 or newer and
+  the Windows SDK installed.
+- CMake 3.25 or newer and a C++23-capable compiler.
+- Geode SDK 6.2.0. Set `GEODE_SDK` to that SDK's source directory; CMake checks
+  its `VERSION` against `mod.json`.
+- Geode bindings for Geometry Dash 2.2091, pinned in CI to
+  `geode-sdk/bindings` commit
+  [`761093ae54525edd1ffb291e393fd7e91cacea79`](https://github.com/geode-sdk/bindings/commit/761093ae54525edd1ffb291e393fd7e91cacea79).
+- fmt 12.2.1, pinned to the Geode SDK's required version to prevent older
+  transitive dependency requests from selecting fmt 12.2.0.
+- Geometry Dash 2.2091 with Geode Loader 6.2.0 or newer for runtime testing.
+
+The CI build uses the SDK version from `mod.json` and the bindings commit above.
+For a local build, install the pinned SDK and bindings:
+
+```powershell
+git clone --branch v6.2.0 --depth 1 https://github.com/geode-sdk/geode.git "$env:USERPROFILE\GeodeSDK-6.2.0"
+geode sdk set-path "$env:USERPROFILE\GeodeSDK-6.2.0"
+geode sdk install-binaries --version 6.2.0 --platform windows
+$env:GEODE_SDK = "$env:USERPROFILE\GeodeSDK-6.2.0"
+git clone https://github.com/geode-sdk/bindings.git "$env:USERPROFILE\GeodeBindings-2.2091"
+git -C "$env:USERPROFILE\GeodeBindings-2.2091" checkout --detach 761093ae54525edd1ffb291e393fd7e91cacea79
+$env:GEODE_BINDINGS_REPO_PATH = "$env:USERPROFILE\GeodeBindings-2.2091"
+geode build -p windows
+```
+
+For the manual CMake workflow, configure and build once, repeat the build for
+an incremental check, then configure into a fresh directory for a clean check:
+
+```powershell
+cmake -S . -B build
+cmake --build build --config Release
+cmake --build build --config Release
+cmake -S . -B build-clean
+cmake --build build-clean --config Release
+```
+
+Test the generated `pachrijam.gdrl.geode` in Geometry Dash 2.2091 with Geode
+Loader 6.2.0 or newer.
 
 ## Code expectations
 

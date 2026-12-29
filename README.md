@@ -10,11 +10,14 @@ This project is under active development. APIs and behavior may change.
 
 ## Requirements
 
-- Geode SDK 6.2.0 or newer
+- Geode SDK 6.2.0
 - Geometry Dash 2.2091
-- CMake 3.21 or newer
+- CMake 3.25 or newer
 - A C++23-compatible compiler
 - Geode CLI
+
+For the pinned Windows compiler, bindings, and loader requirements, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Development setup
 

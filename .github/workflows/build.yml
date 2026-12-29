@@ -28,6 +28,8 @@ jobs:
       - uses: geode-sdk/build-geode-mod-docker@v1
         with:
           target: ${{ matrix.config.target }}
+          sdk: 6.2.0
+          bindings-ref: 761093ae54525edd1ffb291e393fd7e91cacea79
           upload: true
 
   merge:
@@ -37,5 +39,16 @@ jobs:
 
     steps:
       - uses: geode-sdk/build-geode-mod-docker/merge@v1
+        id: merge
         with:
-          upload: true
+          upload: false
+
+      - name: Verify package
+        shell: bash
+        run: test -f "${{ steps.merge.outputs.build-output }}/pachrijam.gdrl.geode"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pachrijam.gdrl.geode
+          path: ${{ steps.merge.outputs.build-output }}/pachrijam.gdrl.geode
+          if-no-files-found: error
