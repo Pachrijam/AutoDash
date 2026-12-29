@@ -1,6 +1,9 @@
 # AutoDash
 
-<img src="logo.png" width="150" alt="AutoDash logo" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/autodash-logo-dark.svg" />
+  <img src="assets/brand/autodash-logo-light.svg" width="435" alt="AutoDash logo" />
+</picture>
 
 AutoDash is a reinforcement-learning project for Geometry Dash, built as a Geode mod.
 
@@ -52,6 +55,7 @@ The project repository is [Pachrijam/lambdaRL](https://github.com/Pachrijam/lamb
 ## License
 
 AutoDash is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+Logo files and their details are in [assets/brand](assets/brand/README.md).
 
 ## Resources
 

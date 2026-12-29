@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-label="AutoDash icon">
+  <defs>
+    <linearGradient id="ad-ring" x2="0" y2="1">
+      <stop stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#ff4f8b"/>
+    </linearGradient>
+    <linearGradient id="ad-screen" x2="0" y2="1">
+      <stop stop-color="#33405c"/>
+      <stop offset="1" stop-color="#141a2a"/>
+    </linearGradient>
+    <clipPath id="ad-clip">
+      <rect x="32" y="32" width="272" height="272" rx="40"/>
+    </clipPath>
+  </defs>
+  <rect x="5" y="5" width="326" height="326" rx="66" fill="#0c0a16"/>
+  <rect x="15" y="15" width="306" height="306" rx="56" fill="url(#ad-ring)"/>
+  <path d="M34 74a40 40 0 0 1 40-40h188a40 40 0 0 1 40 40" transform="translate(0 -11)" fill="none" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/>
+  <rect x="27" y="27" width="282" height="282" rx="45" fill="#0c0a16"/>
+  <g clip-path="url(#ad-clip)">
+    <rect x="32" y="32" width="272" height="272" fill="url(#ad-screen)"/>
+    <rect x="38" y="38" width="74" height="74" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="118" y="38" width="44" height="44" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="168" y="38" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="38" y="118" width="44" height="44" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="238" y="108" width="72" height="72" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="38" y="168" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="204" y="186" width="60" height="60" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="150" y="120" width="34" height="34" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="270" y="186" width="40" height="40" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="148" y="250" width="70" height="70" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="60" y="278" width="50" height="50" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="46" y="57" width="80" height="58" rx="29" fill="#0c0a16"/>
+    <rect x="56" y="67" width="60" height="38" rx="19" fill="#ff4f8b"/>
+    <rect x="72" y="73.5" width="28" height="7" rx="3.5" fill="#fff" opacity="0.6"/>
+    <path d="M143 75l22 22m0 -22l-22 22" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <rect x="46" y="125" width="132" height="58" rx="29" fill="#0c0a16"/>
+    <rect x="56" y="135" width="112" height="38" rx="19" fill="#ff7a5c"/>
+    <rect x="72" y="141.5" width="80" height="7" rx="3.5" fill="#fff" opacity="0.6"/>
+    <path d="M195 143l22 22m0 -22l-22 22" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <defs>
+      <radialGradient id="ad-glow">
+        <stop stop-color="#ffc22e" stop-opacity="0.4"/>
+        <stop offset="1" stop-color="#ffc22e" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="262" cy="228" r="110" fill="url(#ad-glow)"/>
+  </g>
+  <rect x="46" y="207" width="204" height="58" rx="29" fill="#0c0a16"/>
+  <rect x="56" y="217" width="194" height="38" rx="19" fill="#ffc22e"/>
+  <rect x="72" y="223.5" width="124" height="7" rx="3.5" fill="#fff" opacity="0.7"/>
+  <g transform="translate(256 230)">
+    <defs>
+      <linearGradient id="ad-cube" x2="0" y2="1">
+        <stop stop-color="#ffeaa0"/>
+        <stop offset="1" stop-color="#ffab14"/>
+      </linearGradient>
+    </defs>
+    <rect x="-58" y="-58" width="116" height="116" rx="30.4" fill="#0c0a16"/>
+    <rect x="-46" y="-46" width="92" height="92" rx="18.4" fill="url(#ad-cube)"/>
+    <path d="M-33.12 -35.88H27.6" stroke="#fff" stroke-width="6.44" stroke-linecap="round" opacity=".6"/>
+    <path d="M-29.44 36.8H29.44" stroke="#000" stroke-width="7.36" stroke-linecap="round" opacity=".16"/>
+    <rect x="-31.28" y="-18.4" width="77.28" height="36.8" rx="12.88" fill="#14122b"/>
+    <rect x="7.36" y="-9.2" width="24.84" height="18.4" rx="6.44" fill="#6ff3ff"/>
+    <rect x="-18.4" y="-4.14" width="18.4" height="8.28" rx="4.14" fill="#6ff3ff" opacity=".5"/>
+  </g>
+</svg>

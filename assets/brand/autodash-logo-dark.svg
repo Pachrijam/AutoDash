@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1463" height="336" viewBox="0 0 1463 336" role="img" aria-label="AutoDash">
+  <defs>
+    <linearGradient id="ad-ring" x2="0" y2="1">
+      <stop stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#ff4f8b"/>
+    </linearGradient>
+    <linearGradient id="ad-screen" x2="0" y2="1">
+      <stop stop-color="#33405c"/>
+      <stop offset="1" stop-color="#141a2a"/>
+    </linearGradient>
+    <clipPath id="ad-clip">
+      <rect x="32" y="32" width="272" height="272" rx="40"/>
+    </clipPath>
+  </defs>
+  <rect x="5" y="5" width="326" height="326" rx="66" fill="#0c0a16"/>
+  <rect x="15" y="15" width="306" height="306" rx="56" fill="url(#ad-ring)"/>
+  <path d="M34 74a40 40 0 0 1 40-40h188a40 40 0 0 1 40 40" transform="translate(0 -11)" fill="none" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/>
+  <rect x="27" y="27" width="282" height="282" rx="45" fill="#0c0a16"/>
+  <g clip-path="url(#ad-clip)">
+    <rect x="32" y="32" width="272" height="272" fill="url(#ad-screen)"/>
+    <rect x="38" y="38" width="74" height="74" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="118" y="38" width="44" height="44" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="168" y="38" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="38" y="118" width="44" height="44" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="238" y="108" width="72" height="72" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="38" y="168" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="204" y="186" width="60" height="60" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="150" y="120" width="34" height="34" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="270" y="186" width="40" height="40" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="148" y="250" width="70" height="70" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="60" y="278" width="50" height="50" rx="7" fill="none" stroke="#fff" stroke-width="5" opacity="0.05"/>
+    <rect x="46" y="57" width="80" height="58" rx="29" fill="#0c0a16"/>
+    <rect x="56" y="67" width="60" height="38" rx="19" fill="#ff4f8b"/>
+    <rect x="72" y="73.5" width="28" height="7" rx="3.5" fill="#fff" opacity="0.6"/>
+    <path d="M143 75l22 22m0 -22l-22 22" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <rect x="46" y="125" width="132" height="58" rx="29" fill="#0c0a16"/>
+    <rect x="56" y="135" width="112" height="38" rx="19" fill="#ff7a5c"/>
+    <rect x="72" y="141.5" width="80" height="7" rx="3.5" fill="#fff" opacity="0.6"/>
+    <path d="M195 143l22 22m0 -22l-22 22" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <defs>
+      <radialGradient id="ad-glow">
+        <stop stop-color="#ffc22e" stop-opacity="0.4"/>
+        <stop offset="1" stop-color="#ffc22e" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="262" cy="228" r="110" fill="url(#ad-glow)"/>
+  </g>
+  <rect x="46" y="207" width="204" height="58" rx="29" fill="#0c0a16"/>
+  <rect x="56" y="217" width="194" height="38" rx="19" fill="#ffc22e"/>
+  <rect x="72" y="223.5" width="124" height="7" rx="3.5" fill="#fff" opacity="0.7"/>
+  <g transform="translate(256 230)">
+    <defs>
+      <linearGradient id="ad-cube" x2="0" y2="1">
+        <stop stop-color="#ffeaa0"/>
+        <stop offset="1" stop-color="#ffab14"/>
+      </linearGradient>
+    </defs>
+    <rect x="-58" y="-58" width="116" height="116" rx="30.4" fill="#0c0a16"/>
+    <rect x="-46" y="-46" width="92" height="92" rx="18.4" fill="url(#ad-cube)"/>
+    <path d="M-33.12 -35.88H27.6" stroke="#fff" stroke-width="6.44" stroke-linecap="round" opacity=".6"/>
+    <path d="M-29.44 36.8H29.44" stroke="#000" stroke-width="7.36" stroke-linecap="round" opacity=".16"/>
+    <rect x="-31.28" y="-18.4" width="77.28" height="36.8" rx="12.88" fill="#14122b"/>
+    <rect x="7.36" y="-9.2" width="24.84" height="18.4" rx="6.44" fill="#6ff3ff"/>
+    <rect x="-18.4" y="-4.14" width="18.4" height="8.28" rx="4.14" fill="#6ff3ff" opacity=".5"/>
+  </g>
+  <path transform="translate(392.00 245.31) scale(0.21933)" fill="#ffffff" d="M-42 0 342 -644H593L705 0H465L444 -120H288L217 0ZM349 -285H447L424 -408ZM887 10Q823 10 784.5 -24Q746 -58 746 -123Q746 -147 752 -174L816 -474H1058L1000 -200Q999 -197 999 -194Q999 -191 999 -189Q999 -168 1026 -168Q1037 -168 1051.5 -174Q1066 -180 1074 -188L1135 -474H1377L1277 0H1050V-27Q1021 -11 978 -0.5Q935 10 887 10ZM1569 10Q1488 10 1445.5 -28.5Q1403 -67 1403 -134Q1403 -159 1409 -186L1433 -300H1376L1413 -474H1470L1490 -567L1742 -616L1712 -474H1809L1767 -300H1675L1654 -199Q1653 -196 1653 -192.5Q1653 -189 1653 -187Q1653 -157 1692 -157Q1724 -157 1754 -167L1722 -17Q1688 -4 1651.5 3Q1615 10 1569 10ZM2028 10Q1908 10 1842 -36.5Q1776 -83 1776 -174Q1776 -188 1777.5 -204Q1779 -220 1783 -237Q1809 -360 1894 -422Q1979 -484 2133 -484Q2255 -484 2321 -438Q2387 -392 2387 -300Q2387 -286 2385.5 -270Q2384 -254 2380 -237Q2354 -114 2270 -52Q2186 10 2028 10ZM2065 -163Q2091 -163 2107.5 -179Q2124 -195 2133 -237Q2135 -248 2136 -256Q2137 -264 2137 -271Q2137 -294 2127 -302.5Q2117 -311 2097 -311Q2072 -311 2055.5 -295Q2039 -279 2030 -237Q2026 -218 2026 -202Q2026 -180 2036 -171.5Q2046 -163 2065 -163Z"/>
+  <path transform="translate(918.84 245.31) scale(0.21933)" fill="#ffc93d" d="M-21 0 115 -644H421Q501 -644 563 -615Q625 -586 660.5 -531.5Q696 -477 696 -399Q696 -380 693.5 -360Q691 -340 686 -318Q661 -207 613 -136.5Q565 -66 485.5 -33Q406 0 285 0ZM260 -184H296Q336 -184 363.5 -194Q391 -204 409.5 -233Q428 -262 440 -318Q445 -338 446.5 -353.5Q448 -369 448 -382Q448 -423 424.5 -434.5Q401 -446 351 -446H315ZM858 10Q779 10 732.5 -28Q686 -66 686 -146Q686 -162 688 -179.5Q690 -197 694 -216Q721 -341 793 -412.5Q865 -484 979 -484Q1016 -484 1042.5 -474Q1069 -464 1084 -449L1089 -474H1327L1227 0H1017L1012 -31Q982 -12 942 -1Q902 10 858 10ZM977 -163Q991 -163 1002 -167Q1013 -171 1022 -178L1047 -296Q1033 -311 1009 -311Q961 -311 943 -224Q940 -208 940 -197Q940 -176 950.5 -169.5Q961 -163 977 -163ZM1498 10Q1430 10 1372.5 0Q1315 -10 1286 -24L1318 -177Q1339 -165 1369.5 -156Q1400 -147 1430.5 -142Q1461 -137 1482 -137Q1505 -137 1520.5 -138Q1536 -139 1538 -148Q1540 -156 1525 -161Q1510 -166 1486.5 -172Q1463 -178 1439 -187Q1390 -207 1366 -230.5Q1342 -254 1342 -293Q1342 -301 1343 -310Q1344 -319 1346 -329Q1363 -405 1430 -444.5Q1497 -484 1635 -484Q1667 -484 1704 -480.5Q1741 -477 1774 -472Q1807 -467 1825 -460L1793 -308Q1764 -322 1728.5 -329.5Q1693 -337 1665 -337Q1651 -337 1634.5 -336.5Q1618 -336 1606 -333.5Q1594 -331 1592 -324Q1591 -314 1620 -308.5Q1649 -303 1684 -292Q1740 -274 1765 -249.5Q1790 -225 1790 -187Q1790 -178 1788.5 -168.5Q1787 -159 1785 -148Q1769 -75 1701.5 -32.5Q1634 10 1498 10ZM1804 0 1947 -674H2189L2142 -456Q2165 -467 2200 -475.5Q2235 -484 2272 -484Q2352 -484 2392.5 -449Q2433 -414 2433 -348Q2433 -322 2427 -292L2365 0H2123L2180 -272Q2181 -276 2181 -279Q2181 -282 2181 -284Q2181 -306 2155 -306Q2145 -306 2130 -300Q2115 -294 2106 -286L2046 0Z"/>
+</svg>
