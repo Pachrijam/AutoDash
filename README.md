@@ -1,13 +1,17 @@
-# AutoDash
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/autodash-logo-dark.svg" />
+    <img src="assets/brand/autodash-logo-light.svg" width="435" alt="AutoDash logo" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/autodash-logo-dark.svg" />
-  <img src="assets/brand/autodash-logo-light.svg" width="435" alt="AutoDash logo" />
-</picture>
+<h1 align="center">
+  <strong><em>What is AutoDash?</strong></em><br>
+</h1>
 
-AutoDash is a reinforcement-learning project for Geometry Dash, built as a Geode mod.
+AutoDash is a Geode mod that allows an AI agent to complete levels through reinforcement learning. This mod is soley for educational purposes only and not to enable users to complete levels illegitimately.
 
-## Status
+## Project Current Status
 
 This project is under active development. APIs and behavior may change.
 
@@ -49,8 +53,6 @@ Run the mod in Practice Mode first while it is still experimental.
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md),
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) before
 opening an issue or pull request.
-
-The project repository is [Pachrijam/lambdaRL](https://github.com/Pachrijam/lambdaRL).
 
 ## License
 
